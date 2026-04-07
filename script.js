@@ -1,0 +1,1 @@
+console.log("Khaal website loaded");
